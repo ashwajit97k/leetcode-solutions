@@ -38,4 +38,16 @@ I'm using this repository to practice Data Structures and Algorithms and improve
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0231-power-of-two) |
+## Array
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
+## Matrix
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
+## Simulation
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
