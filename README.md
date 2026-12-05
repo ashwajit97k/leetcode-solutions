@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0169-majority-element) |
+| [1859-sorting-the-sentence](https://github.com/ashwajit97k/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 ## Counting
 |  |
 | ------- |
@@ -45,8 +46,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [1108-defanging-an-ip-address](https://github.com/ashwajit97k/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ashwajit97k/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1859-sorting-the-sentence](https://github.com/ashwajit97k/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 ## Greedy
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0409-longest-palindrome) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/ashwajit97k/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
