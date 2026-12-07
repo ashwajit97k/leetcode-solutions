@@ -1,7 +1,6 @@
 class Solution {
 public:
     string sortVowels(string s) {
-        
             vector<int>upper(26,0);
     vector<int>lower(26,0);
 
