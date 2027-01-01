@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0169-majority-element](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## Math
 |  |
 | ------- |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0409-longest-palindrome](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ashwajit97k/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Divide and Conquer
@@ -36,16 +38,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [1859-sorting-the-sentence](https://github.com/ashwajit97k/leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 | [2785-sort-vowels-in-a-string](https://github.com/ashwajit97k/leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/ashwajit97k/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## String
 |  |
 | ------- |
